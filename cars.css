@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101010;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+
+header {
+    background-color: #080808;
+    padding: 20px 45px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #e6b422;
+    font-size: 30px;
+    cursor: pointer;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li {
+    cursor: pointer;
+    color: #ccc;
+}
+
+nav ul li:hover {
+    color: #e6b422;
+}
+
+button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 5px;
+    background-color: #e6b422;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: white;
+}
+
+.nav-btn {
+    padding: 12px 20px;
+}
+
+/* Hero Banner */
+
+.banner {
+    height: 520px;
+
+    background:
+    linear-gradient(to right, #000 10%, transparent),
+    linear-gradient(to top, #101010, transparent),
+    url("https://images.unsplash.com/photo-1555215695-3004980ad54e?w=1600");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    padding: 60px;
+}
+
+.banner-content {
+    max-width: 550px;
+}
+
+.banner-content h3 {
+    color: #e6b422;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.banner-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.banner-content p {
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    color: #ddd;
+}
+
+.secondary {
+    background-color: #444;
+    color: white;
+    margin-left: 10px;
+}
+
+/* Cars Section */
+
+.cars {
+    padding: 45px;
+}
+
+.cars h2,
+.brands h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+/* Car Grid */
+
+.car-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.car-card {
+    background-color: #1c1c1c;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.car-card:hover {
+    transform: scale(1.04);
+}
+
+.car-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.car-info {
+    padding: 20px;
+}
+
+.car-info h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.car-info p {
+    color: #aaa;
+    margin-bottom: 12px;
+}
+
+.car-info h4 {
+    color: #e6b422;
+    margin-bottom: 18px;
+}
+
+.car-info button {
+    width: 100%;
+}
+
+/* Brands */
+
+.brands {
+    padding: 45px;
+}
+
+.brand-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.brand-container div {
+    background-color: #202020;
+    padding: 30px 15px;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.brand-container div:hover {
+    background-color: #e6b422;
+    color: black;
+}
+
+/* Footer */
+
+footer {
+    background-color: #080808;
+    text-align: center;
+    padding: 35px;
+    color: #999;
+}
+
+footer h2 {
+    color: #e6b422;
+    margin-bottom: 12px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 700px) {
+
+    header {
+        padding: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .banner {
+        padding: 25px;
+        height: 420px;
+    }
+
+    .banner-content h1 {
+        font-size: 32px;
+    }
+
+    .cars,
+    .brands {
+        padding: 25px;
+    }
+
+}
